@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+numpy
+scipy
+hnswlib
+requests
+scikit-learn
+pydantic
+python-multipart

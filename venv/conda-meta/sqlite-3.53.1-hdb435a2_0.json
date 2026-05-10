@@ -1,0 +1,44 @@
+{
+  "name": "sqlite",
+  "version": "3.53.1",
+  "build": "hdb435a2_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/win-64",
+  "subdir": "win-64",
+  "fn": "sqlite-3.53.1-hdb435a2_0.conda",
+  "md5": "5833ae18b609bf0790e0bfe6f95b3351",
+  "url": "https://conda.anaconda.org/conda-forge/win-64/sqlite-3.53.1-hdb435a2_0.conda",
+  "sha256": "cdac82f7ff491ac4915161e560094ad830606b1316099046e565ef3dda9f58ce",
+  "depends": [
+    "libsqlite 3.53.1 hf5d6505_0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "constrains": [],
+  "license": "blessing",
+  "timestamp": 1777986518000,
+  "size": 425712,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\Ankur Singh\\anaconda3\\pkgs\\sqlite-3.53.1-hdb435a2_0.conda",
+  "extracted_package_dir": "C:\\Users\\Ankur Singh\\anaconda3\\pkgs\\sqlite-3.53.1-hdb435a2_0",
+  "files": [
+    "Library/bin/sqlite3.exe"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Library/bin/sqlite3.exe",
+        "path_type": "hardlink",
+        "sha256": "829e6071424c74ad279a5c72b86eb7c1b2a3c91c1e0ee79b160905ea2f1c4467",
+        "size_in_bytes": 1368576,
+        "sha256_in_prefix": "829e6071424c74ad279a5c72b86eb7c1b2a3c91c1e0ee79b160905ea2f1c4467"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\Ankur Singh\\anaconda3\\pkgs\\sqlite-3.53.1-hdb435a2_0",
+    "type": 1
+  }
+}
